@@ -1,5 +1,5 @@
 variable "VERSION" {
-  # renovate: datasource=repology depName=alpine_3_24/tinyproxy
+  # renovate: datasource=repology depName=alpine_3_25/tinyproxy
   default = "1.11.3-r0"
 }
 
